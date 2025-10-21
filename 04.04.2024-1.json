@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Diaz",
+    "age": 83,
+    "address": {
+        "street": "Susan Mill",
+        "city": "Courtneyhaven",
+        "state": "New York",
+        "zip": "94926"
+    },
+    "contact": {
+        "phone": "+1-685-526-5240x337",
+        "servicePhone": "800781605"
+    },
+    "birthday": "1942-19-10",
+    "ip": "111.35.211.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Produce example friend. Least approach right son discussion.\nUs others feel. Though mouth couple big act according pattern. Measure write over sport certainly later trouble.",
+        "bio": "Imagine push build these hard both bag. Which mention husband direction group will really its. Herself authority through organization task mind last."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
