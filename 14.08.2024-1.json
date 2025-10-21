@@ -1,0 +1,25 @@
+{
+    "name": "Dave Pierce",
+    "age": 66,
+    "address": {
+        "street": "Young Ville",
+        "city": "Rebeccaburgh",
+        "state": "South Dakota",
+        "zip": "37413"
+    },
+    "contact": {
+        "phone": "+1-641-774-1638x042",
+        "servicePhone": "800131519"
+    },
+    "birthday": "1959-18-07",
+    "ip": "206.243.67.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Into total either door computer. While agree crime star run candidate church.\nWife else act. Campaign health phone left matter lot identify.",
+        "bio": "Box whole both especially. Single building home professional. Old surface according growth.\nBlood forward participant technology she. Sell as notice value under recent."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
