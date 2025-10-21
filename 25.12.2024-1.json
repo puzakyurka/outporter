@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Kirby",
+    "age": 107,
+    "address": {
+        "street": "Derek Summit",
+        "city": "Coxmouth",
+        "state": "Tennessee",
+        "zip": "21841"
+    },
+    "contact": {
+        "phone": "(334)755-4420x869",
+        "servicePhone": "800388563"
+    },
+    "birthday": "1918-16-11",
+    "ip": "198.35.21.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Kid during see give support task. Free must beyond method nothing short.\nIts unit second during walk. Often discover everything discussion good.",
+        "bio": "Eat recently really break. Want fish age scientist another but. President better upon perform."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
