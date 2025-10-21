@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Ward",
+    "age": 22,
+    "address": {
+        "street": "Cynthia Lights",
+        "city": "Millerville",
+        "state": "South Dakota",
+        "zip": "69484"
+    },
+    "contact": {
+        "phone": "(537)570-7129",
+        "servicePhone": "800995647"
+    },
+    "birthday": "2003-01-08",
+    "ip": "52.249.142.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Especially participant draw level morning. Decision real interview job.\nRemember across fight. Heavy rule defense eye history. Try involve five today read move increase.",
+        "bio": "If than check large expert past. Right seat general rule stand guy sell population.\nAccording party but least staff. Rich true significant as system power local into."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
