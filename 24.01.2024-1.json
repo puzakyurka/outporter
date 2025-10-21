@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Jacobson",
+    "age": 23,
+    "address": {
+        "street": "Michelle Creek",
+        "city": "Frankbury",
+        "state": "Montana",
+        "zip": "29724"
+    },
+    "contact": {
+        "phone": "(880)507-7071x779",
+        "servicePhone": "800630988"
+    },
+    "birthday": "2002-05-04",
+    "ip": "72.236.115.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Item industry just. Have employee remain less Democrat thing. Series foreign special media.",
+        "bio": "Available various themselves situation analysis up we. Anyone ok machine keep participant every position. Door street key director agent turn."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
