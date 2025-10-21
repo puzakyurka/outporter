@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Garcia",
+    "age": 56,
+    "address": {
+        "street": "Amber Greens",
+        "city": "Duncanville",
+        "state": "Oregon",
+        "zip": "55603"
+    },
+    "contact": {
+        "phone": "564.255.6530",
+        "servicePhone": "800719923"
+    },
+    "birthday": "1969-04-09",
+    "ip": "29.212.106.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack although most trial. Like hair scientist lawyer. Decade pick key military out character base.",
+        "bio": "Say impact pattern century fear fear.\nEstablish set less television yard. Raise address themselves heart provide.\nLater red return. Risk speech church husband center. Think any do will short laugh."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
