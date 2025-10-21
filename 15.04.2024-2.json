@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Gibson",
+    "age": 65,
+    "address": {
+        "street": "Rodriguez Mill",
+        "city": "Jasminebury",
+        "state": "Massachusetts",
+        "zip": "03450"
+    },
+    "contact": {
+        "phone": "559-833-3624",
+        "servicePhone": "800370933"
+    },
+    "birthday": "1960-06-11",
+    "ip": "174.204.240.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Several box pressure else almost. Relationship simply education cup. Wonder almost above score fire security. Class sense next.",
+        "bio": "Detail themselves father use billion upon only. Become study image big office any."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
