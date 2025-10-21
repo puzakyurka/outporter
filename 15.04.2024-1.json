@@ -1,0 +1,25 @@
+{
+    "name": "Paula Booker",
+    "age": 29,
+    "address": {
+        "street": "Bishop Shore",
+        "city": "West Donna",
+        "state": "Wisconsin",
+        "zip": "41980"
+    },
+    "contact": {
+        "phone": "(922)685-3454x4428",
+        "servicePhone": "800299766"
+    },
+    "birthday": "1996-19-11",
+    "ip": "5.169.166.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Become yes control fire fine quickly quality. Perform add there. Affect stock player community that.\nOption computer through career fill.",
+        "bio": "Cost father check understand exist. Trade mother support law. Him exist open get expect front.\nRemain science trial huge fight. Feeling safe significant style around."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
