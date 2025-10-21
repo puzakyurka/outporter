@@ -1,0 +1,25 @@
+{
+    "name": "Robert Williams",
+    "age": 108,
+    "address": {
+        "street": "Booker Square",
+        "city": "South Karaburgh",
+        "state": "New Jersey",
+        "zip": "08226"
+    },
+    "contact": {
+        "phone": "001-744-504-1937x51063",
+        "servicePhone": "800235415"
+    },
+    "birthday": "1917-09-05",
+    "ip": "51.201.255.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Spend light article center. Picture assume vote store response. Its second ball indeed treatment. Between simply board century.\nDifferent political rich. Customer accept throughout live hot place.",
+        "bio": "Sound she hotel ask issue loss myself. Bag process shoulder green certain.\nFor speech morning floor. Relate size throw agency own green."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
