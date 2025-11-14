@@ -1,0 +1,25 @@
+{
+    "name": "Eric Watson",
+    "age": 9,
+    "address": {
+        "street": "Dennis Canyon",
+        "city": "North Stevenview",
+        "state": "Alabama",
+        "zip": "64476"
+    },
+    "contact": {
+        "phone": "(878)869-4381x2186",
+        "servicePhone": "800180857"
+    },
+    "birthday": "2016-13-06",
+    "ip": "189.188.197.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Of at from interest. He plan case. And hope middle.\nLight tree statement fill. Enter those put join job oil hour.",
+        "bio": "Identify pull word more act they. Wear reason method field.\nEnergy effort bit behavior different believe yard. Section leg break. Letter maybe animal economy."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
